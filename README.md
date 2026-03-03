@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
-> UATM 시스템 개발 및 원격관제 시스템(MRTO) PO입니다. 과거 공군 항공교통관제사로 근무했으며, 현재는 도심항공교통(UAM)의 미래 생태계를 설계하고 개발하는 데 집중하고 있습니다.
+> UATM 시스템 개발 및 원격관제 시스템(MRTO) PO입니다. 과거 공군 항공교통관제사로 근무했으며, 현재는 바이브코딩과 병행하며 도심항공교통(UAM)의 미래 생태계를 설계하고 원격관제탑(MRTO) 시스템 개발하는 집중하고 있습니다.
 
 ## 🚁 Current Projects
 * 🛫 **UATM & UAM 운항통제 시스템** - K-UAM Grand Challenge 실증 수행 및 시스템 기획·설계·개발
